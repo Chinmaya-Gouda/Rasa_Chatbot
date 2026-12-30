@@ -66,7 +66,7 @@ RASA_BOT/
 
 ### Step 1: Clone Repository
 ```bash
-git clone https://github.com/pbharatchandra/RASA_BOT.git
+https://github.com/Chinmaya-Gouda/Rasa_Chatbot.git
 cd RASA_BOT
 ```
 
@@ -265,8 +265,8 @@ This project is created for educational purposes.
 
 ## 👨‍💻 Author
 
-**P. Bharat Chandra**  
-GitHub: [@pbharatchandra](https://github.com/pbharatchandra)
+**Chinmaya Gouda**  
+GitHub: [@Chinmaya-Gouda](https://github.com/Chinmaya-Gouda)
 
 ---
 
